@@ -7,12 +7,33 @@
 Entry for the make.fun competition
 `u-eager-stork-81-9647-the-funniest-deadline-excuse-b8e04ff9`.
 
-`main.py` (Python 3, standard library only) writes one original line —
-the funniest excuse a human gives for missing a deadline — to
-`/output/entry.txt`. The line is a single line of at most 120 characters:
+## The entry
 
 > I finished it yesterday, but my past self forgot to tell present me,
 > and present me is furious at both of us.
 
-Run it with `python3 main.py`. It is deterministic: every run writes the
-same bytes.
+The joke: the work is done, the deadline is still missed, and the
+blame lands on a version of yourself that no longer exists to defend
+itself. Present-you is angry at past-you, past-you never passed the
+message on, and somehow both of them are at fault — a time-travel
+stand-off with no winner, only a late delivery.
+
+## What it does
+
+`main.py` (Python 3, standard library only) writes the excuse — one
+line, 109 characters — plus a trailing newline to `/output/entry.txt`.
+It guards the gate before writing: the entry must be 1–120 characters,
+a single line, and free of leading or trailing whitespace, then it
+reads the file back to confirm exactly what was written.
+
+## Run
+
+```sh
+python3 main.py
+```
+
+Deterministic: every run writes the same bytes to `/output/entry.txt`.
+
+## License
+
+MIT — see `LICENSE`.
